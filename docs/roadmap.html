@@ -213,7 +213,7 @@
   <main class="wrap">
     <section class="hero">
       <h1>Bot-Roadmap</h1>
-      <p>Community-Bot für Discord und Twitch · Stand: <span id="stand">18.12.2026</span></p>
+      <p>Community-Bot für Discord und Twitch · Stand: <span id="stand">23.12.2026</span></p>
     </section>
 
     <section class="progress" aria-label="Fortschritt">
@@ -251,7 +251,15 @@
       </summary>
       <p class="note">Die Roadmap wird regelmäßig aktualisiert, in der Regel einmal am Tag. Hier steht, was sich an welchem Tag geändert hat – zum Aufklappen.</p>
       <details class="log">
-        <summary><span class="log-date">18.12.2026</span><span class="log-title">Discord-Einstellungen im Dashboard im Test</span><span class="log-new">Neueste</span><span class="chev" aria-hidden="true"></span></summary>
+        <summary><span class="log-date">23.12.2026</span><span class="log-title">Ausfall-Meldung und Titel/Kategorie live</span><span class="log-new">Neueste</span><span class="chev" aria-hidden="true"></span></summary>
+        <ul>
+          <li><span class="chg chg-live">Live</span><span>Ausfall-Meldung</span></li>
+          <li><span class="chg chg-live">Live</span><span>Titel und Kategorie mit Vorlagen</span></li>
+          <li><span class="chg chg-info">Geändert</span><span>Dashboard-Komfort: volle Seiten in Reiter geordnet, Sprung-Links führen direkt an die richtige Stelle</span></li>
+        </ul>
+      </details>
+      <details class="log">
+        <summary><span class="log-date">18.12.2026</span><span class="log-title">Discord-Einstellungen im Dashboard im Test</span><span class="chev" aria-hidden="true"></span></summary>
         <ul>
           <li><span class="chg chg-test">Im Test</span><span>Discord-Einstellungen im Dashboard</span></li>
           <li><span class="chg chg-info">Geändert</span><span>Testgelände: Test-Posts werden wieder aufgeräumt, Fortschritt des Probelaufs sichtbar</span></li>
@@ -495,6 +503,14 @@
           <summary><span class="card-head"><h4>Links automatisch aus verbundenen Konten</h4><span class="chev" aria-hidden="true"></span></span><div class="tags"><span class="tag">Web</span><span class="tag">Twitch</span><span class="tag">TikTok</span></div></summary>
           <p>Wer Twitch und TikTok verbunden hat, muss die Links nicht mehr von Hand eintragen – sie werden übernommen und bei einer Umbenennung auf Wunsch aktualisiert.</p>
         </details>
+        <details class="card s-live" data-status="live">
+          <summary><span class="card-head"><h4>Ausfall-Meldung</h4><span class="chev" aria-hidden="true"></span></span><div class="tags"><span class="tag">Web</span><span class="tag">Discord</span></div></summary>
+          <p>Ist der Bot länger nicht erreichbar, schickt das Dashboard eine Meldung an die Admins – und wieder eine, sobald er zurück ist.</p>
+        </details>
+        <details class="card s-live" data-status="live">
+          <summary><span class="card-head"><h4>Titel und Kategorie mit Vorlagen</h4><span class="chev" aria-hidden="true"></span></span><div class="tags"><span class="tag">Web</span><span class="tag">Twitch</span></div></summary>
+          <p>Stream-Titel und Kategorie im Dashboard setzen, mit eigenen Vorlagen und einer mitzählenden Nummer (z. B. „Tag 12“). Tags werden wie bei Twitch einzeln eingegeben und gleich auf Twitchs Regeln geprüft.</p>
+        </details>
       </div>
 
       <!-- GEPLANT -->
@@ -536,7 +552,7 @@
         </details>
         <details class="card s-plan" data-status="plan">
           <summary><span class="card-head"><h4>Dashboard-Komfort</h4><span class="chev" aria-hidden="true"></span></span><div class="tags"><span class="tag tag-test">Im Test</span><span class="tag">Web</span></div></summary>
-          <p>Suche im Dashboard, Einstellungen mit Freigabe von anderen Kanälen kopieren, Liste der letzten Raids mit Shoutout-Knopf und eine selbst anpassbare Handy-Schnellleiste. Dazu kurze „?“-Erklärungen an jeder Einstellung, ein Schutz vor verlorenen Änderungen, ein Kasten „Neu im Dashboard“, die Roadmap direkt im Dashboard, das Dashboard als App fürs Handy und für Admins eine Versions-Anzeige mit Update-Hinweis. Twitch muss nur noch einmal für alle Funktionen verbunden werden, und das Dashboard zeigt selbst an, wann der Bot eine Änderung übernommen hat.</p>
+          <p>Suche im Dashboard, Einstellungen mit Freigabe von anderen Kanälen kopieren, Liste der letzten Raids mit Shoutout-Knopf und eine selbst anpassbare Handy-Schnellleiste. Dazu kurze „?“-Erklärungen an jeder Einstellung, ein Schutz vor verlorenen Änderungen, ein Kasten „Neu im Dashboard“, die Roadmap direkt im Dashboard, das Dashboard als App fürs Handy und für Admins eine Versions-Anzeige mit Update-Hinweis. Twitch muss nur noch einmal für alle Funktionen verbunden werden, und das Dashboard zeigt selbst an, wann der Bot eine Änderung übernommen hat. Volle Seiten sind in Reiter geordnet, und Sprung-Links führen direkt an die richtige Stelle.</p>
         </details>
         <details class="card s-plan" data-status="plan">
           <summary><span class="card-head"><h4>Testgelände</h4><span class="chev" aria-hidden="true"></span></span><div class="tags"><span class="tag tag-test">Im Test</span><span class="tag">Web</span><span class="tag">Discord</span><span class="tag">Twitch</span></div></summary>
@@ -545,10 +561,6 @@
         <details class="card s-plan" data-status="plan">
           <summary><span class="card-head"><h4>Stream-Rückblick</h4><span class="chev" aria-hidden="true"></span></span><div class="tags"><span class="tag tag-test">Im Test</span><span class="tag">Web</span><span class="tag">Twitch</span></div></summary>
           <p>Nach jedem Stream die wichtigsten Zahlen auf einen Blick: Zuschauer- und Chat-Verlauf, Follower, Raids, genutzte Befehle, Clips und der Vergleich mit den letzten Streams.</p>
-        </details>
-        <details class="card s-plan" data-status="plan">
-          <summary><span class="card-head"><h4>Ausfall-Meldung</h4><span class="chev" aria-hidden="true"></span></span><div class="tags"><span class="tag tag-test">Im Test</span><span class="tag">Web</span><span class="tag">Discord</span></div></summary>
-          <p>Ist der Bot länger nicht erreichbar, schickt das Dashboard eine Meldung an die Admins – und wieder eine, sobald er zurück ist.</p>
         </details>
         <details class="card s-plan" data-status="plan">
           <summary><span class="card-head"><h4>Raid-Vorschlag zum Streamende</h4><span class="chev" aria-hidden="true"></span></span><div class="tags"><span class="tag tag-test">Im Test</span><span class="tag">Web</span><span class="tag">Twitch</span></div></summary>
@@ -569,10 +581,6 @@
         <details class="card s-plan" data-status="plan">
           <summary><span class="card-head"><h4>Pixelbude-Kalender</h4><span class="chev" aria-hidden="true"></span></span><div class="tags"><span class="tag tag-test">Im Test</span><span class="tag">Web</span><span class="tag">Twitch</span></div></summary>
           <p>Wochenansicht, wer aus der Pixelbude wann streamt – aus den Twitch-Zeitplänen der Streamer.</p>
-        </details>
-        <details class="card s-plan" data-status="plan">
-          <summary><span class="card-head"><h4>Titel und Kategorie mit Vorlagen</h4><span class="chev" aria-hidden="true"></span></span><div class="tags"><span class="tag tag-test">Im Test</span><span class="tag">Web</span><span class="tag">Twitch</span></div></summary>
-          <p>Stream-Titel und Kategorie im Dashboard setzen, mit eigenen Vorlagen und einer mitzählenden Nummer (z. B. „Tag 12“). Tags werden wie bei Twitch einzeln eingegeben und gleich auf Twitchs Regeln geprüft.</p>
         </details>
         <details class="card s-plan" data-status="plan">
           <summary><span class="card-head"><h4>Eigene Startseite im Dashboard</h4><span class="chev" aria-hidden="true"></span></span><div class="tags"><span class="tag tag-test">Im Test</span><span class="tag">Web</span></div></summary>
