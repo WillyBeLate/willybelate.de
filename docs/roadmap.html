@@ -213,7 +213,7 @@
   <main class="wrap">
     <section class="hero">
       <h1>Bot-Roadmap</h1>
-      <p>Community-Bot für Discord und Twitch · Stand: <span id="stand">23.12.2026</span></p>
+      <p>Community-Bot für Discord und Twitch · Stand: <span id="stand">24.12.2026</span></p>
     </section>
 
     <section class="progress" aria-label="Fortschritt">
@@ -251,7 +251,19 @@
       </summary>
       <p class="note">Die Roadmap wird regelmäßig aktualisiert, in der Regel einmal am Tag. Hier steht, was sich an welchem Tag geändert hat – zum Aufklappen.</p>
       <details class="log">
-        <summary><span class="log-date">23.12.2026</span><span class="log-title">Ausfall-Meldung und Titel/Kategorie live</span><span class="log-new">Neueste</span><span class="chev" aria-hidden="true"></span></summary>
+        <summary><span class="log-date">24.12.2026</span><span class="log-title">Vier neue Funktionen im Test, eine geplant</span><span class="log-new">Neueste</span><span class="chev" aria-hidden="true"></span></summary>
+        <ul>
+          <li><span class="chg chg-test">Im Test</span><span>Moment merken</span></li>
+          <li><span class="chg chg-test">Im Test</span><span>Start-Check vor dem Stream</span></li>
+          <li><span class="chg chg-test">Im Test</span><span>Stream-Profile</span></li>
+          <li><span class="chg chg-test">Im Test</span><span>Kanalpunkte-Belohnungen</span></li>
+          <li><span class="chg chg-neu">Neu</span><span>Hinweis zum Neu-Verbinden (geplant)</span></li>
+          <li><span class="chg chg-info">Geändert</span><span>Pixelbude-Kalender: Termine auf Wunsch auch als Discord-Event</span></li>
+          <li><span class="chg chg-info">Geändert</span><span>Eigene Alerts: gemeinsamer Lautstärke-Regler für alle Alerts</span></li>
+        </ul>
+      </details>
+      <details class="log">
+        <summary><span class="log-date">23.12.2026</span><span class="log-title">Ausfall-Meldung und Titel/Kategorie live</span><span class="chev" aria-hidden="true"></span></summary>
         <ul>
           <li><span class="chg chg-live">Live</span><span>Ausfall-Meldung</span></li>
           <li><span class="chg chg-live">Live</span><span>Titel und Kategorie mit Vorlagen</span></li>
@@ -579,8 +591,8 @@
           <p>Alle Einstellungen per Knopf als Datei sichern und bei Bedarf mit Vorschau wieder einspielen.</p>
         </details>
         <details class="card s-plan" data-status="plan">
-          <summary><span class="card-head"><h4>Pixelbude-Kalender</h4><span class="chev" aria-hidden="true"></span></span><div class="tags"><span class="tag tag-test">Im Test</span><span class="tag">Web</span><span class="tag">Twitch</span></div></summary>
-          <p>Wochenansicht, wer aus der Pixelbude wann streamt – aus den Twitch-Zeitplänen der Streamer.</p>
+          <summary><span class="card-head"><h4>Pixelbude-Kalender</h4><span class="chev" aria-hidden="true"></span></span><div class="tags"><span class="tag tag-test">Im Test</span><span class="tag">Web</span><span class="tag">Twitch</span><span class="tag">Discord</span></div></summary>
+          <p>Wochenansicht, wer aus der Pixelbude wann streamt – aus den Twitch-Zeitplänen der Streamer. Einzelne Termine lassen sich auf Wunsch auch als Discord-Event anlegen, das sich bei Änderungen mitändert.</p>
         </details>
         <details class="card s-plan" data-status="plan">
           <summary><span class="card-head"><h4>Eigene Startseite im Dashboard</h4><span class="chev" aria-hidden="true"></span></span><div class="tags"><span class="tag tag-test">Im Test</span><span class="tag">Web</span></div></summary>
@@ -612,7 +624,7 @@
         </details>
         <details class="card s-plan" data-status="plan">
           <summary><span class="card-head"><h4>Eigene Alerts</h4><span class="chev" aria-hidden="true"></span></span><div class="tags"><span class="tag tag-test">Im Test</span><span class="tag">Twitch</span><span class="tag">Web</span></div></summary>
-          <p>Alerts für Follows, Subs, Gift-Subs, Raids und Bits direkt im Dashboard gestalten – mit eigenen Bildern, GIFs, Videos und Sounds, Vorlagen, Varianten und frei anordenbarer Vorschau. Eingebunden als eine Quelle in OBS.</p>
+          <p>Alerts für Follows, Subs, Gift-Subs, Raids und Bits direkt im Dashboard gestalten – mit eigenen Bildern, GIFs, Videos und Sounds, Vorlagen, Varianten und frei anordenbarer Vorschau. Eingebunden als eine Quelle in OBS. Ein gemeinsamer Lautstärke-Regler (mit Stumm-Schalter) gilt für alle Alerts.</p>
         </details>
         <details class="card s-plan" data-status="plan">
           <summary><span class="card-head"><h4>Alert-Bibliothek</h4><span class="chev" aria-hidden="true"></span></span><div class="tags"><span class="tag tag-test">Im Test</span><span class="tag">Web</span><span class="tag">Twitch</span></div></summary>
@@ -625,6 +637,26 @@
         <details class="card s-plan" data-status="plan">
           <summary><span class="card-head"><h4>Discord-Einstellungen im Dashboard</h4><span class="chev" aria-hidden="true"></span></span><div class="tags"><span class="tag tag-test">Im Test</span><span class="tag">Web</span><span class="tag">Discord</span></div></summary>
           <p>Die Server-Einstellungen des Bots lassen sich auch bequem im Dashboard ändern. Admins geben mehrere Ankündigungs-Kanäle frei, und jeder Streamer wählt selbst, wohin seine Ankündigungen gehen.</p>
+        </details>
+        <details class="card s-plan" data-status="plan">
+          <summary><span class="card-head"><h4>Moment merken</h4><span class="chev" aria-hidden="true"></span></span><div class="tags"><span class="tag tag-test">Im Test</span><span class="tag">Twitch</span><span class="tag">Web</span></div></summary>
+          <p>Während des Streams per Chat-Befehl oder Knopf einen besonderen Moment markieren – auch Mods können das. Die Momente stehen danach im Stream-Rückblick und als Marker bei Twitch.</p>
+        </details>
+        <details class="card s-plan" data-status="plan">
+          <summary><span class="card-head"><h4>Start-Check vor dem Stream</h4><span class="chev" aria-hidden="true"></span></span><div class="tags"><span class="tag tag-test">Im Test</span><span class="tag">Web</span><span class="tag">Twitch</span></div></summary>
+          <p>Eine Karte „Bin ich startklar?“ prüft vor dem Stream auf einen Blick, ob alles verbunden ist und die Alerts in OBS ankommen – mit Sprung zur passenden Einstellung und Test-Alert per Knopf.</p>
+        </details>
+        <details class="card s-plan" data-status="plan">
+          <summary><span class="card-head"><h4>Stream-Profile</h4><span class="chev" aria-hidden="true"></span></span><div class="tags"><span class="tag tag-test">Im Test</span><span class="tag">Web</span><span class="tag">Twitch</span></div></summary>
+          <p>Mehrere Einstellungs-Sätze (z. B. je Spiel oder Format) speichern und mit einem Klick umschalten – mit Vorschau vorher und Rückgängig danach.</p>
+        </details>
+        <details class="card s-plan" data-status="plan">
+          <summary><span class="card-head"><h4>Kanalpunkte-Belohnungen</h4><span class="chev" aria-hidden="true"></span></span><div class="tags"><span class="tag tag-test">Im Test</span><span class="tag">Twitch</span><span class="tag">Web</span></div></summary>
+          <p>Zuschauer lösen mit Kanalpunkten Sounds oder GIFs im Stream aus. Die Belohnungen werden im Dashboard eingerichtet, abgespielt wird über die eigene Alert-Quelle; wird etwas übersprungen, gibt es die Punkte zurück.</p>
+        </details>
+        <details class="card s-plan" data-status="plan">
+          <summary><span class="card-head"><h4>Hinweis zum Neu-Verbinden</h4><span class="chev" aria-hidden="true"></span></span><div class="tags"><span class="tag">Web</span></div></summary>
+          <p>Braucht eine Funktion ein neues Recht bei Twitch, YouTube, TikTok oder Spotify oder ist ein Zugang abgelaufen, zeigt das Dashboard das deutlich an – mit Knopf „Jetzt neu verbinden“.</p>
         </details>
       </div>
 
